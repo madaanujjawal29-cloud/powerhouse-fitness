@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IRONVAULT ELITE | Premium Fitness Club, Sambhal</title>
+<meta name="claude:search" content="Landing page for IRONVAULT ELITE, a luxury gym and recovery club in Sambhal, Uttar Pradesh. A 3D metallic dumbbell rotates in the hero and follows the page as you scroll. Dark cinematic look with silver and gold accents, glass cards, membership tiers and contact details. Similar to an elite fitness club or Equinox-style site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@300;400;600&display=swap">
+<style>
+:root{--bg:#050506;--ch:#121318;--silver:#c9ced6;--dim:#8b909b;--gold:#d8b36a;--gold2:#fff1c9;--ice:#6fe8ff;--txt:#eceef2;
+--glass:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);box-sizing:border-box;color-scheme:dark;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg)}
+body{background:radial-gradient(1200px 700px at 80% -10%,#1c1a14 0,transparent 60%),radial-gradient(900px 600px at 0% 60%,#0d1418 0,transparent 60%),var(--bg);
+color:var(--txt);font:400 1rem/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;font-weight:900;line-height:.92;text-transform:uppercase;letter-spacing:.01em}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+main,nav,footer{position:relative;z-index:2}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;transition:.4s}
+nav.s{background:rgba(5,5,6,.65);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.logo{font:900 1.5rem 'Big Shoulders Display',sans-serif;letter-spacing:.08em;color:var(--txt);text-decoration:none}
+.logo i{color:var(--gold);font-style:normal}
+nav ul{display:flex;gap:2rem;list-style:none;padding:0}
+nav a{color:var(--silver);text-decoration:none;font-size:.9rem;transition:.3s}
+nav a:hover,a:focus-visible{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn{display:inline-block;padding:.95rem 2rem;border-radius:99px;font-weight:600;text-decoration:none;color:#1a1305;background:linear-gradient(120deg,#a5864a,var(--gold2) 45%,var(--gold));box-shadow:0 10px 40px -8px rgba(216,179,106,.55);transition:.35s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 50px -8px rgba(216,179,106,.8)}
+.btn.g{background:var(--glass);color:var(--txt);border:1px solid var(--line);box-shadow:none;backdrop-filter:blur(10px)}
+.btn.g:hover{border-color:var(--gold);color:var(--gold)}
+section{min-height:100vh;padding:120px 6vw;display:flex;flex-direction:column;justify-content:center}
+#hero{padding-top:110px}
+.hero-t{max-width:min(680px,100%)}
+h1{font-size:clamp(3.6rem,11vw,9.5rem);background:linear-gradient(180deg,#fff,#9aa0ab 70%,#555a63);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span{display:block;background:linear-gradient(100deg,#8a6d33,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--silver);font-size:1.15rem;max-width:30rem;margin:1.6rem 0 2.2rem;font-weight:300}
+.row{display:flex;gap:1rem;flex-wrap:wrap}
+.stats{display:flex;gap:3rem;margin-top:4rem;flex-wrap:wrap}
+.stats b{display:block;font:900 clamp(2.2rem,5vw,3.4rem)/1 'Big Shoulders Display',sans-serif;color:var(--gold)}
+.stats small{color:var(--dim)}
+h2{font-size:clamp(2.6rem,7vw,6rem);max-width:12ch}
+h2+p{color:var(--silver);max-width:34rem;margin-top:1.2rem;font-weight:300}
+.right{align-items:flex-end;text-align:right}.right h2+p{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:3rem}
+.half{width:min(100%,640px)}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:1.8rem;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 60px -30px #000,inset 0 1px 0 rgba(255,255,255,.12);position:relative;overflow:hidden;transition:transform .4s,border-color .4s}
+.glass::after{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,0%),rgba(216,179,106,.16),transparent 60%);opacity:0;transition:.4s;pointer-events:none}
+.glass:hover{transform:translateY(-6px);border-color:rgba(216,179,106,.5)}.glass:hover::after{opacity:1}
+.ic{width:44px;height:44px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:1rem;filter:drop-shadow(0 0 8px rgba(216,179,106,.5))}
+h3{font-size:1.9rem;margin-bottom:.5rem}
+.glass p{color:var(--dim);font-size:.95rem}
+.tier{text-align:left}.tier .pr{font:900 3.2rem/1 'Big Shoulders Display',sans-serif;margin:.8rem 0;color:var(--txt)}
+.tier .pr small{font:300 .9rem Manrope;color:var(--dim)}
+.tier ul{list-style:none;padding:0;margin:1rem 0 1.6rem;color:var(--silver);font-size:.92rem}
+.tier li{padding:.4rem 0;border-bottom:1px solid var(--line)}
+.tier.hot{border-color:var(--gold);box-shadow:0 0 80px -20px rgba(216,179,106,.5),0 30px 60px -30px #000}
+.tag{position:absolute;top:1rem;right:1rem;font-size:.75rem;color:#1a1305;background:var(--gold);padding:.15rem .7rem;border-radius:99px;font-weight:600}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-top:2.5rem;max-width:900px}
+.contact a:not(.btn){color:var(--gold2);text-decoration:none;font-size:1.35rem;font-weight:600}
+footer{padding:2.5rem 6vw calc(2.5rem + env(safe-area-inset-bottom,0px));color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:rgba(5,5,6,.8)}
+.rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none;filter:none}
+.ld h1 span,.ld .lead,.ld .row,.ld .stats{animation:up 1.2s cubic-bezier(.2,.7,.2,1) both}
+.ld .lead{animation-delay:.3s}.ld .row{animation-delay:.45s}.ld .stats{animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(50px)}}
+.scroll{position:absolute;bottom:28px;left:6vw;color:var(--dim);font-size:.8rem;display:flex;align-items:center;gap:.8rem}
+.scroll::before{content:"";width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:ln 2s infinite}
+@keyframes ln{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+#hero{position:relative}
+@media(max-width:800px){nav ul{display:none}section{padding:100px 6vw}.right{align-items:flex-start;text-align:left}.right h2+p{margin-left:0}
+#hero{justify-content:flex-start;padding-top:96px}.stats{gap:1.6rem;margin-top:2rem}.scroll{display:none}.lead{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav id="nav">
+<a class="logo" href="#hero" data-brand-logo></a>
+<ul><li><a href="#club">The Club</a></li><li><a href="#recovery">Recovery</a></li><li><a href="#train">Training</a></li><li><a href="#join">Membership</a></li><li><a href="#visit">Visit</a></li></ul>
+<a class="btn g" href="#join" style="padding:.6rem 1.4rem">Join now</a>
+</nav>
+<main>
+<section id="hero" class="ld">
+<div class="hero-t">
+<h1><span style="-webkit-text-fill-color:initial;background:none;color:var(--silver);font-size:.28em;letter-spacing:.3em;margin-bottom:1rem">Sambhal’s private fitness club</span>Forged<span>In Iron</span></h1>
+<p class="lead">Competition-grade strength floors, cold plunge, infrared sauna and coached programming, built for people who treat training as a craft.</p>
+<div class="row"><a class="btn" href="#join">Book a private tour</a><a class="btn g" href="#club">Explore the club</a></div>
+<div class="stats"><div><b data-n="12000">0</b><small>sq ft training floor</small></div><div><b data-n="25">0</b><small>certified coaches</small></div><div><b data-n="24">0</b><small>hour member access</small></div></div>
+</div>
+<div class="scroll">Scroll to enter the vault</div>
+</section>
+
+<section id="club" class="right">
+<h2 class="rv">Built like a vault</h2>
+<p class="rv">Imported plate-loaded machines, calibrated free weights and a floor planned around how strong people actually train. Never crowded, never rushed.</p>
+<div class="grid half rv" style="margin-left:auto;grid-template-columns:1fr 1fr;text-align:left" id="g1"></div>
+</section>
+
+<section id="recovery">
+<h2 class="rv">Recover like a pro</h2>
+<p class="rv">Strength is built between sessions. Our recovery suite is included in every Black and Vault membership.</p>
+<div class="grid half rv" id="g2" style="grid-template-columns:1fr 1fr"></div>
+</section>
+
+<section id="train" class="right">
+<h2 class="rv">Coached, not guessed</h2>
+<p class="rv">Every member starts with a movement assessment and a written plan, then gets reviewed every four weeks.</p>
+<div class="grid half rv" id="g3" style="margin-left:auto;grid-template-columns:1fr 1fr;text-align:left"></div>
+</section>
+
+<section id="join">
+<h2 class="rv" style="max-width:none;text-align:center;align-self:center">Choose your level</h2>
+<div class="grid rv" id="g4" style="max-width:1100px;width:100%;align-self:center"></div>
+<p style="text-align:center;color:var(--dim);margin:1.5rem auto 0;font-size:.85rem">Sample prices shown. Final fees are confirmed by the club.</p>
+</section>
+
+<section id="visit">
+<h2 class="rv" style="max-width:14ch">Step inside</h2>
+<p class="rv">Walk in for a private tour or message the owner directly. A coach will plan your first week with you.</p>
+<div class="contact rv">
+<div class="glass"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>Find us</h3><p>Near Sarthal Choki,<br>Sambhal, Uttar Pradesh, India</p><br><a class="btn g" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sarthal+Choki+Sambhal">Open in Maps</a></div>
+<div class="glass"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><h3>Call or message</h3><p>Owner: Ujjawal Madaan</p><p><a href="tel:+917078287886">+91 70782 87886</a></p><br><div class="row"><a class="btn" href="tel:+917078287886">Call now</a><a class="btn g" target="_blank" rel="noopener" href="https://wa.me/917078287886">WhatsApp</a></div></div>
+</div>
+</section>
+</main>
+<footer><span>© 2026 <span data-brand></span>. Owner: Ujjawal Madaan.</span><span>Near Sarthal Choki, Sambhal, Uttar Pradesh</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* Change the gym name here, everywhere updates */
+const BRAND="IRONVAULT ELITE";
+const [b1,...b2]=BRAND.split(" ");
+document.querySelectorAll("[data-brand]").forEach(e=>e.textContent=BRAND);
+document.querySelector("[data-brand-logo]").innerHTML=b1+" <i>"+b2.join(" ")+"</i>";
+document.title=BRAND+" | Premium Fitness Club, Sambhal";
+
+const P={bolt:"M13 2 4 14h7l-1 8 9-12h-7z",snow:"M12 2v20M4 7l16 10M20 7 4 17",flame:"M12 22c4 0 7-3 7-7 0-5-5-6-5-12-4 3-9 6-9 12 0 4 3 7 7 7z",drop:"M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z",wave:"M2 12c3-6 5-6 8 0s5 6 8 0 3-3 4-2",dumb:"M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12",target:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z",heart:"M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z",user:"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",leaf:"M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 19l8-8",clock:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2",shield:"M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"};
+const ic=k=>`<svg class="ic" viewBox="0 0 24 24"><path d="${P[k]}"/></svg>`;
+const card=(k,t,d)=>`<div class="glass">${ic(k)}<h3>${t}</h3><p>${d}</p></div>`;
+const fill=(id,a)=>document.getElementById(id).innerHTML=a.map(x=>card(...x)).join("");
+fill("g1",[["dumb","Strength floor","Calibrated plates, power racks and deadlift platforms."],["target","Performance zone","Sled lanes, turf and conditioning rigs."],["clock","Open 24 hours","Member access on your schedule."],["shield","Private lockers","Towels, showers and secure storage."]]);
+fill("g2",[["snow","Cold plunge","Controlled 4 to 10°C ice bath for faster recovery."],["flame","Infrared sauna","Deep heat that eases tight muscles and joints."],["wave","Steam room","Ease stiffness and unwind after heavy sessions."],["leaf","Mobility studio","Guided stretching and soft-tissue work."]]);
+fill("g3",[["user","1-on-1 coaching","A coach who knows your lifts, goals and history."],["bolt","Strength programs","Periodised blocks for size, strength and power."],["heart","Fat-loss plans","Training plus nutrition guidance you can sustain."],["target","Athlete prep","Sport-specific speed, power and conditioning."]]);
+const tiers=[["Silver","1,499",["Full gym floor access","Locker and showers","Intro movement assessment"]],["Black","2,999",["Everything in Silver","Cold plunge and sauna","Monthly coach review","Guest pass each month"],1],["Vault","5,999",["Everything in Black","Personal training sessions","Custom nutrition plan","Priority 24-hour access"]]];
+document.getElementById("g4").innerHTML=tiers.map(t=>`<div class="glass tier${t[3]?" hot":""}">${t[3]?'<span class="tag">Most chosen</span>':""}<h3>${t[0]}</h3><div class="pr">₹${t[1]} <small>per month</small></div><ul>${t[2].map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn${t[3]?"":" g"}" href="#visit">Choose ${t[0]}</a></div>`).join("");
+
+/* UI behaviour */
+const nav=document.getElementById("nav");
+addEventListener("scroll",()=>nav.classList.toggle("s",scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+document.querySelectorAll(".glass").forEach(c=>c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}));
+document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n,t0=performance.now()+700;(function f(t){const p=Math.min(Math.max((t-t0)/1800,0),1);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString("en-IN")+(n>=1000?"+":"");if(p<1)requestAnimationFrame(f)})(performance.now())});
+
+/* Three.js dumbbell */
+try{
+const cv=document.getElementById("gl");
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,100);C.position.set(0,0,9);
+
+/* studio environment: softboxes baked into a PMREM for real reflections */
+const env=new THREE.Scene();env.background=new THREE.Color(0x0a0a0c);
+const box=(w,h,x,y,z,c,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);env.add(m)};
+box(14,4,0,8,0,0xffffff,5);box(3,12,-9,0,2,0xfff0d0,4);box(3,12,9,0,-2,0x9fe8ff,3.5);box(10,2,0,-6,5,0xffd89a,2);box(6,6,0,2,-9,0xffffff,2);
+const pm=new THREE.PMREMGenerator(R);const envTex=pm.fromScene(env,.02).texture;S.environment=envTex;
+
+const steel=new THREE.MeshStandardMaterial({color:0xd5d9df,metalness:1,roughness:.22,envMapIntensity:1.3});
+const dark=new THREE.MeshStandardMaterial({color:0x1b1c21,metalness:1,roughness:.3,envMapIntensity:1.1});
+const gold=new THREE.MeshStandardMaterial({color:0xd8b36a,metalness:1,roughness:.2,envMapIntensity:1.4});
+const g=new THREE.Group(),rotX=a=>a.rotation.z=Math.PI/2;
+const add=(geo,mat,x)=>{const m=new THREE.Mesh(geo,mat);m.rotation.z=Math.PI/2;m.position.x=x;g.add(m);return m};
+/* knurled handle */
+add(new THREE.CylinderGeometry(.17,.17,2.6,48,1),steel,0);
+for(let i=-10;i<=10;i++){if(Math.abs(i)<2)continue;}
+const kn=new THREE.Mesh(new THREE.CylinderGeometry(.185,.185,1.6,64,1),new THREE.MeshStandardMaterial({color:0x9ea3ab,metalness:1,roughness:.5,envMapIntensity:1}));kn.rotation.z=Math.PI/2;g.add(kn);
+for(let i=0;i<46;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(.19,.006,6,40),dark);r.rotation.y=Math.PI/2;r.position.x=-.78+i*.034;g.add(r)}
+for(const s of[-1,1]){
+ add(new THREE.CylinderGeometry(.26,.26,.16,40),gold,s*1.0);
+ const hx=add(new THREE.CylinderGeometry(.95,.95,.85,6),dark,s*1.62);hx.rotation.x=Math.PI/6;
+ const hx2=add(new THREE.CylinderGeometry(.9,.9,.2,6),steel,s*2.1);hx2.rotation.x=Math.PI/6;
+ add(new THREE.CylinderGeometry(.42,.42,.06,48),gold,s*2.22);
+ const tr=new THREE.Mesh(new THREE.TorusGeometry(.78,.018,10,6),gold);tr.rotation.y=Math.PI/2;tr.position.x=s*1.26;tr.rotation.z=Math.PI/6;g.add(tr);
+ add(new THREE.CylinderGeometry(.97,.97,.05,6),gold,s*1.2).rotation.x=Math.PI/6;
+}
+const rig=new THREE.Group();rig.add(g);S.add(rig);
+/* lights */
+const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,6,6);S.add(key);
+const rim=new THREE.PointLight(0xd8b36a,60,20);rim.position.set(-5,2,-3);S.add(rim);
+const ice=new THREE.PointLight(0x6fe8ff,35,20);ice.position.set(5,-2,-2);S.add(ice);
+S.add(new THREE.AmbientLight(0x404050,.4));
+/* soft contact shadow */
+const sc=document.createElement("canvas");sc.width=sc.height=128;const x=sc.getContext("2d"),gr=x.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,"rgba(0,0,0,.85)");gr.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=gr;x.fillRect(0,0,128,128);
+const sh=new THREE.Mesh(new THREE.PlaneGeometry(6,2.4),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;S.add(sh);
+const glow=new THREE.Mesh(new THREE.PlaneGeometry(9,9),new THREE.MeshBasicMaterial({map:(()=>{const c=document.createElement("canvas");c.width=c.height=128;const q=c.getContext("2d"),r=q.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,"rgba(216,179,106,.28)");r.addColorStop(1,"rgba(216,179,106,0)");q.fillStyle=r;q.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)})(),transparent:true,depthWrite:false}));glow.position.z=-2;S.add(glow);
+
+const secs=[...document.querySelectorAll("section")];
+let W,H,mob,mx=0,my=0,tx=0,ty=0,sp=0;
+const size=()=>{W=innerWidth;H=innerHeight;mob=W<800;R.setSize(W,H,false);C.aspect=W/H;C.position.z=mob?11:9;C.updateProjectionMatrix()};size();addEventListener("resize",size);
+addEventListener("pointermove",e=>{mx=e.clientX/W*2-1;my=e.clientY/H*2-1});
+/* keyframes per section: x, y, scale, tiltZ, extra spin */
+const K=()=>mob?[[0,-1.9,.62,.2,0],[0,2.6,.4,.5,1.2],[0,2.6,.4,-.4,2.4],[0,2.6,.4,.3,3.6],[0,2.2,.38,-.2,4.8],[0,2.6,.4,0,6]]:[[2.1,.1,1,.18,0],[-3.6,.2,.75,.5,1.6],[3.4,.2,.7,-.4,3.2],[-3.6,.3,.72,.35,4.8],[0,2.9,.5,-.2,6.4],[3.2,.3,.7,0,8]];
+const ease=t=>t*t*(3-2*t);
+let cur={x:0,y:0,s:1,z:0,sp:0};
+const clock=new THREE.Clock();
+function tick(){
+ const t=clock.getElapsedTime(),mid=scrollY+H/2,ks=K();
+ let i=0;const cs=secs.map(s=>s.offsetTop+s.offsetHeight/2);
+ while(i<cs.length-2&&mid>cs[i+1])i++;
+ const f=ease(Math.min(Math.max((mid-cs[i])/(cs[i+1]-cs[i]),0),1)),a=ks[i],b=ks[Math.min(i+1,ks.length-1)];
+ const L=(k)=>a[k]+(b[k]-a[k])*f;
+ const tg={x:L(0),y:L(1),s:L(2),z:L(3),sp:L(4)};
+ for(const k in cur)cur[k]+=(tg[k]-cur[k])*.07;
+ tx+=(mx-tx)*.05;ty+=(my-ty)*.05;
+ rig.position.set(cur.x+tx*.35,cur.y+Math.sin(t*.9)*.12-ty*.2,0);
+ rig.scale.setScalar(cur.s);
+ rig.rotation.set(ty*.25+.25,tx*.35,cur.z);
+ g.rotation.y=t*.3+cur.sp;g.rotation.x=Math.sin(t*.35)*.18;
+ sh.position.set(rig.position.x,-2.1*cur.s+(mob?-.5:0)-.25,0);sh.scale.setScalar(cur.s*(1-Math.sin(t*.9)*.04));sh.material.opacity=Math.max(.15,1-Math.abs(cur.y)*.2);
+ glow.position.x=rig.position.x;glow.position.y=rig.position.y;
+ rim.position.x=-5+tx*3;ice.position.x=5+tx*3;
+ R.render(S,C);requestAnimationFrame(tick)}
+tick();
+}catch(e){console.error("3D unavailable",e)}
+</script>
+</body>
+</html>
